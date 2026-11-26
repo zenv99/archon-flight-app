@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- This build is signed with a new app signing key. If you already have 1.0.5 or an earlier 1.0.6 test installed, uninstall it first, then install this APK. Android and Obtainium will not update over the old key.
+- Uninstalling clears local app data such as saved instrument order and unlock state. After you install the new build, open the app and tap “Have a code?” to enter your unlock code again.
+
 ## 1.0.5
 
 - The onboard ADS-B receiver is the primary traffic source whenever its reports are fresh. It uses GDL 90 on UDP port 4000 and needs no account.
