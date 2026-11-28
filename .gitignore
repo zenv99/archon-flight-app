@@ -1,0 +1,16 @@
+
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.p8
+*.pem
+key.properties
+keystore.properties
+google-services.json
+service-account*.json
+.dev.vars
+keys-local/
