@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7
+
+- Settings scrolls and stays responsive, Tools opens reliably, and the heading digits match the compass rose. Same signing key as 1.0.6, so it updates in place.
+
 ## 1.0.6
 
 - This build is signed with a new app signing key. If you already have 1.0.5 or an earlier 1.0.6 test installed, uninstall it first, then install this APK. Android and Obtainium will not update over the old key.

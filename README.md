@@ -8,7 +8,7 @@ It is not a certified flight instrument. It is not approved for navigation, and 
 
 1. Install [Obtainium](https://github.com/ImranR98/Obtainium).
 2. Add this app from `https://github.com/zenv99/archon-flight-app-releases`.
-3. Install the arm64 release asset named `archon-flight-app-<version>-arm64.apk`.
+3. Install the release asset named `archon-flight-app-<version>.apk` (1.0.6 and earlier used `-arm64.apk`).
 4. Later releases install over this copy when the package name and the signing certificate stay the same.
 
 Allow installation from Obtainium if Android asks. This build is for arm64 phones and tablets.
